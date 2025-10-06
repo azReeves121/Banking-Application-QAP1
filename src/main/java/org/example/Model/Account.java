@@ -33,4 +33,8 @@ public class Account {
     public List<Transaction> getTransactions() {
         return Collections.unmodifiableList(transactions);
     }
+    @Override
+    public String toString() {
+        return "Account{id='" + id + "', owner='" + ownerName + "', balance=" + balance + "}";
+    }
 }

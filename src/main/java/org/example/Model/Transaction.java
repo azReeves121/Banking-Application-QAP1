@@ -10,4 +10,8 @@ public record Transaction(String type, double amount, Instant at, String note) {
         if (at == null) throw new IllegalArgumentException("timestamp required");
         // note may be null/blank
     }
+    @Override
+    public String toString() {
+        return "Transaction{" + type + ", amount=" + amount + ", at=" + at + (note != null ? ", note=" + note : "") + "}";
+    }
 }
