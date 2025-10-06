@@ -11,7 +11,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 
 public final class BankServiceImplTest {
 
-    private SelfTest() {}
+    private BankServiceImplTest() {}
 
     private static void check(boolean condition, String name, AtomicInteger pass, AtomicInteger fail) {
         if (condition) {

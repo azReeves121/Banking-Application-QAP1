@@ -3,7 +3,8 @@ package org.example;
 import org.example.Service.BankService;
 import org.example.Service.BankServiceImpl;
 
-public class App {
+
+public class Main {
     public static void main(String[] args) {
         BankService bank = new BankServiceImpl();
         String accA = bank.createAccount("Alice");
@@ -19,6 +20,6 @@ public class App {
 
         // Optional: run built-in self-tests
         System.out.println("\nRunning self-tests...");
-        SelfTest.run();
+        BankServiceImplTest.run();
     }
 }
