@@ -9,7 +9,7 @@ import org.example.Service.BankServiceImpl;
 import java.util.concurrent.atomic.AtomicInteger;
 
 
-public final class SelfTest {
+public final class BankServiceImplTest {
 
     private SelfTest() {}
 
